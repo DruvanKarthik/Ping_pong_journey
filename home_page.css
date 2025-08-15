@@ -1,0 +1,118 @@
+/* Make nav bar stretch across the top */
+.homebar ul {
+    background-color: rgba(0, 0, 0, 0.6); /* transparent black */
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;                /* arrange items in a row */
+    justify-content: flex-end;    /* push items to the right */
+}
+
+/* Style each menu item */
+.homebar li {
+    margin: 0;
+}
+
+/* Style links */
+.homebar a {
+    color: whitesmoke;
+    display: block;
+    padding: 15px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* Hover effect */
+.homebar a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Background image for the page */
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("./Ping pong journey/4d7l_lfmr_211202.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: grid;
+}
+
+/* Remove extra padding in header so nav sticks at top */
+header {
+    margin: 0;
+    padding: 0;
+}
+
+.Bala_profile {
+    width: 200px;
+    height: 200px;
+    background-color: rgb(26, 24, 24);
+    background-image: url("./Ping pong journey/bala/Profile_pic.png");
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 78.68%;
+}
+
+.Hangul_profile {
+    width: 200px;
+    height: 200px;
+    background-color: #0E3522;
+    background-image: url("./Ping pong journey/Hangul/Profile_pic.png");
+    background-size: 70%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 78.68%;
+}
+
+.Zhungo_profile {
+    width: 200px;
+    height: 200px;
+    background-color: #3C7552;
+    background-image: url("./Ping pong journey/Zhungo/Profile_pic.png");
+    background-size: 60%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 78.68%;
+}
+
+.ChoiShingh_profile {
+    width: 200px;
+    height: 200px;
+    background-color: #668E74;
+    background-image: url("./Ping pong journey/ChoiSingh/Profile_pic.png");
+    background-size: 70%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 78.68%;
+}
+
+
+/* Existing styles remain unchanged above */
+
+/* NEW — Wrapper for profile elements */
+.profile-container {
+    display: flex;
+    justify-content: center;     /* Center horizontally */
+    align-items: center;         /* Center vertically (when possible) */
+    flex-wrap: wrap;              /* Allow wrapping to next line */
+    gap: 75px;                    /* Space between profiles */
+    margin-top: 30px;             /* Space below the nav bar */
+    min-height: calc(100vh - 60px); /* Center vertically within viewport, accounting for nav height */
+}
+
+/* Ensure profiles stay centered in small devices */
+.profile-container > div {
+    flex: 0 1 200px; /* Keep profile width but allow wrapping */
+}
+
+/* Mobile-friendly: stack profiles vertically on narrow screens */
+@media (max-width: 600px) {
+    .profile-container {
+        flex-direction: column; /* Stack vertically */
+        gap: 15px;
+    }
+}
+
